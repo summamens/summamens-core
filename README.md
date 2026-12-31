@@ -6,6 +6,12 @@ SUMMAMENS Core is a local, model-independent research prototype exploring how pe
 
 It complements the longitudinal research and eleven research syntheses at [SUMMAMENS](https://summamens.com/). This repository is a technical experiment, not a trained foundation model, an autonomous AI or a claim of machine consciousness.
 
+## Try the interactive demonstrator
+
+**[Launch SUMMAMENS Core on Hugging Face](https://huggingface.co/spaces/summamens/summamens-core)** — explore the same baseline scenario in a browser, adjust source labels, confidence and agent proposals, and inspect why a decision is eligible for human review or requires further review. No model or inference API is used. The browser port reconstructs memory for each run; the Python reference demonstrates persistence across reloads.
+
+
+
 ## Architecture
 
 ```mermaid
